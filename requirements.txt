@@ -1,0 +1,20 @@
+# AI Market Trend Analyzer — Phase 1 runtime dependencies
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.32,<1.0
+pydantic>=2.9,<3.0
+pydantic-settings>=2.6,<3.0
+python-dotenv>=1.0,<2.0
+
+# Market data
+yfinance>=0.2.50
+finnhub-python>=2.4
+requests>=2.32,<3.0
+
+# Analytics
+pandas>=2.2,<3.0
+numpy>=1.26,<3.0
+ta>=0.11
+pyarrow>=17.0
+
+# Scheduling
+apscheduler>=3.10,<4.0
